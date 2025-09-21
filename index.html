@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botão Power</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <label>
+    <input type="checkbox" id="powerBtn">
+    <div class="icon">
+      <div class="shadow"></div>
+      <div class="iconBox">
+        <ion-icon name="power-outline"></ion-icon>
+      </div>
+    </div>
+  </label>
+
+  <!-- Ionicons -->
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <!-- Script para trocar background -->
+  <script>
+    const powerBtn = document.getElementById("powerBtn");
+    const body = document.body;
+
+    powerBtn.addEventListener("change", () => {
+      if (powerBtn.checked) {
+        body.classList.add("on");
+      } else {
+        body.classList.remove("on");
+      }
+    });
+  </script>
+</body>
+</html>
